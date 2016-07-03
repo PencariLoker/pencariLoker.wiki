@@ -3,4 +3,6 @@
 3. npm install
 4. bower install
 5. gulp
-6. `npm run dev` atau `npm run start`
+6. `node --harmony_proxies ace migration:run`
+7. `node --harmony_proxies ace db:seed` (Insert Default Admin)
+8. `npm run dev` atau `npm run start`
