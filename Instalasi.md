@@ -1,12 +1,6 @@
-Instalasi PencariLoker
-
-* git clone https://github.com/PencariLoker/pencariLoker.git
-* cd pencariLoker
-* npm install
-* bower install
-* gulp --production
-
-
-Run
-* npm run dev (untuk **development**)
-* npm run start (untuk production)
+1. `git clone https://github.com/PencariLoker/pencariLoker.git`  
+2. cd pencariLoker
+3. npm install
+4. bower install
+5. gulp
+6. `npm run dev` atau `npm run start`
